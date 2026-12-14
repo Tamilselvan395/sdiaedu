@@ -130,7 +130,7 @@ class PageController extends Controller
     {
         $queryNumber = trim($certificate_number);
         $certificate = Certificate::where('certificate_number', $queryNumber)
-            ->with('student')
+            ->with(['student', 'course'])
             ->first();
 
         $searched = true;
@@ -143,7 +143,7 @@ class PageController extends Controller
     {
         $queryNumber = trim($certificate_number);
         $certificate = Certificate::where('certificate_number', $queryNumber)
-            ->with('student')
+            ->with(['student', 'course'])
             ->firstOrFail();
 
         $staticCourses = Certificate::getStaticCourses();

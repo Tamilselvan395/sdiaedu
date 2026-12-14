@@ -135,6 +135,36 @@ class PageControllerTest extends TestCase
         $followed->assertSee($certificate->static_course_title);
     }
 
+    public function test_verify_certificate_displays_enrolled_course_name_instead_of_static_fallback(): void
+    {
+        $course = Course::factory()->create([
+            'id' => 8,
+            'title' => 'International Montessori Teacher Training Course',
+            'certificate_name' => 'International Diploma in Montessori Education',
+        ]);
+
+        $certificate = Certificate::factory()->create([
+            'certificate_number' => 'SDIA-2026-T-IMT-343',
+            'course_id' => $course->id,
+        ]);
+
+        $response = $this->get(route('pages.verify-certificate.result', [
+            'certificate_number' => 'SDIA-2026-T-IMT-343',
+        ]));
+
+        $response->assertStatus(200);
+        $response->assertSee('International Diploma in Montessori Education');
+        $response->assertDontSee('FINE ARTS, OIL PAINTING');
+
+        $printResponse = $this->get(route('pages.verify-certificate.print', [
+            'certificate_number' => 'SDIA-2026-T-IMT-343',
+        ]));
+
+        $printResponse->assertStatus(200);
+        $printResponse->assertSee('International Diploma in Montessori Education');
+        $printResponse->assertDontSee('FINE ARTS, OIL PAINTING');
+    }
+
     public function test_verify_certificate_shows_not_found_for_invalid_number(): void
     {
         $response = $this->followingRedirects()->get(route('pages.verify-certificate', [

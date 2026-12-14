@@ -190,12 +190,16 @@ class Certificate extends Model
     }
 
     /**
-     * Get the static course title without querying the courses database.
+     * Get the course title for the certificate/marksheet.
      */
     public function getStaticCourseTitleAttribute(): string
     {
         if (! empty($this->attributes['course_name'])) {
             return $this->attributes['course_name'];
+        }
+
+        if ($this->course) {
+            return $this->course->certificate_name ?: $this->course->title;
         }
 
         if (! empty($this->course_id) && isset(self::STATIC_COURSES[$this->course_id])) {
