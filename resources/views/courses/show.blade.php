@@ -380,7 +380,7 @@
                                 [
                                     'title' => 'Hybrid Delivery',
                                     'icon' => 'fa-solid fa-laptop',
-                                    'description' => 'Study in-person at our modern Chennai campus or join interactive 2-way live online classes worldwide.'
+                                    'description' => 'Study in-person at our modern Madurai campus or join interactive 2-way live online classes worldwide.'
                                 ],
                                 [
                                     'title' => 'Zero Exam Stress',
@@ -613,8 +613,8 @@
                                         'answer' => $course->class_schedule ?? 'Classes are scheduled flexibly with weekend options (2 hours/session) or weekday evening batches (1 hour, twice a week).'
                                     ],
                                     [
-                                        'question' => 'Can learners switch between Campus (Chennai) and Online batches?',
-                                        'answer' => 'Yes, our hybrid infrastructure allows seamless switching between in-person classroom sessions at our Chennai campus and live interactive online sessions.'
+                                        'question' => 'Can learners switch between Campus (Madurai) and Online batches?',
+                                        'answer' => 'Yes, our hybrid infrastructure allows seamless switching between in-person classroom sessions at our Madurai campus and live interactive online sessions.'
                                     ],
                                     [
                                         'question' => 'How is the graduation certificate verified?',

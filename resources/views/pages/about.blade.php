@@ -70,7 +70,7 @@
                         </li>
                         <li class="flex items-start gap-3">
                             <i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i>
-                            <span><strong>Dual Delivery Options:</strong> Attend in our modern campus in Chennai or via live, interactive online sessions globally.</span>
+                            <span><strong>Dual Delivery Options:</strong> Attend in our modern campus in Madurai or via live, interactive online sessions globally.</span>
                         </li>
                     </ul>
                 </div>

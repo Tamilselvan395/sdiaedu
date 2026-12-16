@@ -237,7 +237,7 @@
                                         name="mode_preference" 
                                         class="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-amber-500 focus:bg-white"
                                     >
-                                        <option value="In-Person">In-Person Classroom (Chennai)</option>
+                                        <option value="In-Person">In-Person Campus (Madurai)</option>
                                         <option value="Online">Interactive Live Online</option>
                                         <option value="Hybrid">Hybrid (Flexible)</option>
                                     </select>

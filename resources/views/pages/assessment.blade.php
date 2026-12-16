@@ -432,7 +432,7 @@
                             Which learning format suits your family schedule?
                         </h2>
                         <p class="text-sm text-slate-500 mt-1.5">
-                            We offer both physical academy classrooms in Chennai and live 1-on-1 / micro-group online batches.
+                            We offer both physical academy classrooms in Madurai and live 1-on-1 / micro-group online batches.
                         </p>
                     </div>
                     
@@ -440,15 +440,15 @@
                         <!-- In-Person Campus -->
                         <button 
                             type="button" 
-                            @click="answers.mode = 'In-Person Campus (Chennai)'; step = 5"
+                            @click="answers.mode = 'In-Person Campus (Madurai)'; step = 5"
                             class="group p-5 rounded-2xl border-2 text-left transition-all duration-200 hover:shadow-md hover:border-amber-400"
-                            :class="answers.mode === 'In-Person Campus (Chennai)' ? 'border-amber-500 bg-amber-50/70 ring-4 ring-amber-500/10' : 'border-slate-200 bg-white hover:bg-slate-50/60'"
+                            :class="answers.mode === 'In-Person Campus (Madurai)' ? 'border-amber-500 bg-amber-50/70 ring-4 ring-amber-500/10' : 'border-slate-200 bg-white hover:bg-slate-50/60'"
                         >
                             <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-3 group-hover:scale-105 transition-transform">
                                 <i class="fa-solid fa-building-columns"></i>
                             </div>
                             <strong class="block text-slate-900 text-base">In-Person Campus</strong>
-                            <span class="text-xs font-semibold text-blue-700 block mb-1">Chennai Academy</span>
+                            <span class="text-xs font-semibold text-blue-700 block mb-1">Madurai Academy</span>
                             <p class="text-xs text-slate-500 leading-relaxed">Direct mentorship in specialized audio-visual classrooms.</p>
                         </button>
 
